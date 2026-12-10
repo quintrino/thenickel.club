@@ -101,6 +101,7 @@ PLATFORMS
   x86_64-darwin-25
 
 DEPENDENCIES
+  bigdecimal
   jekyll
   jekyll-feed
   jekyll-seo-tag
